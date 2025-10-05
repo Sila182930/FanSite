@@ -1,0 +1,45 @@
+* {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    
+}
+:root {
+    --font-color:black;
+}
+
+a {
+    color: var(--font-color);
+}
+
+body {
+    background-color: rgb(255, 247, 236);
+    align-items: center;
+}
+
+.boxmain {
+    width: auto;
+    height: auto;
+    background-color: rgb(167, 211, 250);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.boxmain img {
+    border-radius: 50%;
+    margin: 150px 50px 150px 150px;
+}
+
+.boxmain .info {
+    width: 100%;
+    margin-right: 100px;
+
+    hr{
+        border: 1px solid black;
+    }
+}
+
+a:hover {
+    color: rgb(3, 0, 182);
+}
