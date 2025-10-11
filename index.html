@@ -1,27 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fansite</title>
-    <link rel="stylesheet" href="styl.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta name="description" content="แฟนไซต์ข้อมูลของ XLR8 ร่างเอเลี่ยนความเร็วสูงจาก Ben 10 รวมประวัติ ความสามารถ จุดอ่อน และสถิติแบบอ่านง่าย">
+    <title>XLR8 (เอ็กซ์เลอเรท)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/xlr8png.png">
 </head>
 <body>
-    <div class="boxmain">
-        <img src="290130818_598636081631107_9152062434102504574_n.png" alt="Tackle" width="500">
-        <div class="info">
-            <h1>Tackle4826 (พี่แท็ค) </h1>
-            <h1>ชื่อ: อภิเดช เตี่ยไพบูลย์</h1>
-            <hr>
-            <h1>Social Media</h1>
-            <ul>
-                <li style="color: blue;"><i class="fab fa-facebook"></i> <a href="https://www.facebook.com/Tackleza">Facebook</a></li>
-                <li><i class="fab fa-x-twitter"></i> <a href="https://twitter.com/TackleMinecraft">Twitter</a></li>
-                <li style="color: red;"><i class="fab fa-youtube"></i> <a href="https://www.youtube.com/tackle4826">Youtube</a></li>
+    <header class="hero" id="top">
+        <nav class="nav">
+            <a class="brand" href="#top" aria-label="กลับสู่ด้านบน">XLR8</a>
+            <button class="nav__toggle" aria-label="เปิด/ปิดเมนู" aria-expanded="false">☰</button>
+            <ul class="nav__links">
+                <li><a href="#overview">ภาพรวม</a></li>
+                <li><a href="#abilities">ความสามารถ</a></li>
+                <li><a href="#weaknesses">จุดอ่อน</a></li>
+                <li><a href="#stats">สถิติ</a></li>
+                <li><a href="#trivia">เกร็ดน่ารู้</a></li>
+                <li><a href="#gallery">แกลเลอรี</a></li>
             </ul>
-            <hr>
+        </nav>
+
+        <div class="hero__content">
+            <img class="hero__img" src="assets/OS_XLR8_with_visor.webp" alt="XLR8" />
+            <div class="hero__text">
+                <h1>XLR8 (เอ็กซ์เลอเรท)</h1>
+                <p>ร่างเอเลี่ยนความเร็วเหนือเสียงของ Ben 10 สายพันธุ์ Kineceleran จากดาว Kinet</p>
+                <a class="btn btn--primary" href="#overview">เริ่มสำรวจ</a>
+            </div>
         </div>
-    </div>
+        <div class="hero__bg-lines" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <section id="overview" class="section container">
+            <h2>ภาพรวม</h2>
+            <p>
+                XLR8 คือหนึ่งในร่างยอดฮิตของ Ben 10 ที่เน้น “ความเร็ว” เป็นหลัก จุดเด่นคือการเร่งจาก 0 สู่ความเร็วสูงมากได้ในเสี้ยววินาที
+                สามารถรับรู้โลกรอบตัวช้าลงเหมือนหยุดเวลา ทำให้ทั้งการหลบ การโจมตี และการแก้ปัญหาเกิดขึ้นได้อย่างแม่นยำในเวลาอันสั้น
+            </p>
+            <ul class="facts">
+                <li><strong>เผ่าพันธุ์:</strong> Kineceleran</li>
+                <li><strong>บ้านเกิด:</strong> ดาว Kinet</li>
+                <li><strong>บทบาท:</strong> หน่วยจู่โจม/สอดแนมด้วยความเร็วสูง</li>
+                <li><strong>สไตล์การต่อสู้:</strong> ตีแล้วไป (hit-and-run), หลบแบบสายฟ้า</li>
+            </ul>
+        </section>
+
+        <section id="abilities" class="section section--alt container">
+            <h2>ความสามารถ</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>ความเร็วเหนือเสียง</h3>
+                    <p>เร่งความเร็วสูงมากจนเกิดลมกรรโชก วิ่งบนกำแพง/ผิวน้ำได้ และทำคอมโบรัว ๆ ก่อนคู่ต่อสู้จะรู้ตัว</p>
+                </article>
+                <article class="card">
+                    <h3>ปฏิกิริยาและการรับรู้เวลา</h3>
+                    <p>รับรู้โลกช้าลง ทำให้คำนวณเส้นทาง หลบหลีก และหยิบจับวัตถุความเร็วสูงได้อย่างปลอดภัย</p>
+                </article>
+                <article class="card">
+                    <h3>ความคล่องตัวขั้นสุด</h3>
+                    <p>เลี้ยวฉับพลัน เปลี่ยนทิศได้ทันที ใช้แรงเหวี่ยงเพิ่มพลังโจมตี และหยุดได้อย่างแม่นยำ</p>
+                </article>
+                <article class="card">
+                    <h3>สร้างลมและแรงดัน</h3>
+                    <p>ใช้ความเร็วสร้างลมพัดกดดันศัตรู กวาดพื้นที่ หรือดับไฟในบางสถานการณ์</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="weaknesses" class="section container">
+            <h2>จุดอ่อนและข้อจำกัด</h2>
+            <ul class="list">
+                <li><strong>เวลาจำกัดของออมนิทริกซ์:</strong> เวลาแปลงร่างมีจำกัด หากหมดเวลาระหว่างภารกิจอาจเสี่ยงสูง</li>
+                <li><strong>แรงปะทะหนัก:</strong> ไม่เหมาะรับการโจมตีตรง ๆ ที่รุนแรง ต้องพึ่งการหลบมากกว่า</li>
+                <li><strong>พื้นผิวและสภาพแวดล้อม:</strong> น้ำแข็ง โคลน หรือพื้นลื่นทำให้สูญเสียการยึดเกาะ</li>
+                <li><strong>ไม่ใช่นักบิน:</strong> บินไม่ได้ ต้องอาศัยพื้นผิวในการเคลื่อนที่ความเร็วสูง</li>
+            </ul>
+        </section>
+
+        <section id="stats" class="section section--alt container">
+            <h2>สถิติ (ประมาณการแบบแฟนไซต์)</h2>
+            <div class="stats">
+                <div class="stat"><span>ความเร็ว</span><div class="bar" data-value="98"></div></div>
+                <div class="stat"><span>ความคล่องตัว</span><div class="bar" data-value="95"></div></div>
+                <div class="stat"><span>พละกำลัง</span><div class="bar" data-value="45"></div></div>
+                <div class="stat"><span>ความทนทาน</span><div class="bar" data-value="60"></div></div>
+                <div class="stat"><span>ไหวพริบ</span><div class="bar" data-value="85"></div></div>
+                <div class="stat"><span>สติ/สมาธิ</span><div class="bar" data-value="80"></div></div>
+            </div>
+            <p class="note">หมายเหตุ: ตัวเลขเป็นการประเมินจากมุมมองแฟน ๆ เพื่อความสนุก ไม่ใช่ค่าทางการ</p>
+        </section>
+
+        <section id="trivia" class="section container">
+            <h2>เกร็ดน่ารู้</h2>
+            <ul class="list">
+                <li>รองเท้ากรงเล็บช่วยยึดเกาะพื้นผิวเวลาวิ่งความเร็วสูง</li>
+                <li>หน้ากากแบบแหลมลดแรงต้านอากาศและปกป้องใบหน้า</li>
+                <li>เหมาะกับภารกิจสอดแนมหรือเก็บหลักฐานที่ต้องการความเร็วและความเงียบ</li>
+            </ul>
+        </section>
+
+        <section id="gallery" class="section section--alt container">
+            <h2>แกลเลอรี</h2>
+            <div class="grid grid--gallery">
+                <figure class="shot">
+                    <img src="assets/maxresdefault.jpg" alt="XLR8" />
+                    <figcaption>โทนสีและเส้นความเร็วที่ได้แรงบันดาลใจจาก XLR8</figcaption>
+                </figure>
+                <figure class="shot">
+                    <img src="assets/xlr8png.png" alt="XLR8" />
+                    <figcaption>เงาร่างเชิงสัญลักษณ์ (วาดใหม่)</figcaption>
+                </figure>
+                <figure class="shot">
+                    <img src="assets/XLR8_action_pose.webp" alt="XLR8" />
+                    <figcaption>สัญลักษณ์ความเร็ว (ไม่ใช่โลโก้ทางการ)</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>ไซต์นี้จัดทำขึ้นโดยแฟน ๆ เพื่อการศึกษาและความบันเทิง ไม่เป็นทางการและไม่เกี่ยวข้องกับเจ้าของลิขสิทธิ์ Ben 10</p>
+            <a class="to-top" href="#top" aria-label="กลับไปด้านบน">↑ กลับบนสุด</a>
+        </div>
+    </footer>
+
+    <script>
+    // เมนูมือถือ
+    const toggle = document.querySelector('.nav__toggle');
+    const links = document.querySelector('.nav__links');
+    if (toggle && links) {
+        toggle.addEventListener('click', () => {
+            const expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', String(!expanded));
+            links.classList.toggle('open');
+        });
+    }
+
+    // แอนิเมชันกราฟสถิติเมื่อเลื่อนถึง
+    const bars = document.querySelectorAll('.bar');
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                const v = e.target.getAttribute('data-value');
+                e.target.style.setProperty('--value', v + '%');
+                e.target.classList.add('fill');
+                io.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.4 });
+    bars.forEach(b => io.observe(b));
+    </script>
 </body>
 </html>
